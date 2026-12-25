@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-25 01:01:23,http://45.192.97.170:8880/play/265867.m3u8
+2026-12-25 10:10:22,http://45.192.97.170:8880/play/265867.m3u8
 
 📺央视频道,#genre#
 CCTV-1,http://45.192.97.170:8880/play/265867.m3u8
@@ -22,10 +22,10 @@ CCTV-2,http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8
 CCTV-2,https://smart.pendy.dpdns.org/Smart.php?id=cctv2
 CCTV-2,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225588/index.m3u8
 CCTV-2,http://[2409:8087:1a01:df::406f]:80/wh7f454c46tw1241164675_1575082505/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8?icpid=88888888&RTS=1713968070&from=4&hms_devid=692&prioritypopid=4&online=1713968070&vqe=3
-CCTV-3,http://173.208.234.146/live/cctv3.m3u8
-CCTV-3,http://45.192.97.170:8880/play/265869.m3u8
 CCTV-3,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+CCTV-3,http://45.192.97.170:8880/play/265869.m3u8
 CCTV-3,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+CCTV-3,http://173.208.234.146/live/cctv3.m3u8
 CCTV-3,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226021
 CCTV-3,http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8
 CCTV-3,http://[2409:8087:1a01:df::4041]:80/TVOD/88888888/224/3221225799/main.m3u8
@@ -33,18 +33,18 @@ CCTV-3,https://smart.pendy.dpdns.org/Smart.php?id=cctv3
 CCTV-3,http://[2409:8087:1a01:df::4041]/TVOD/88888888/224/3221225799/main.m3u8
 CCTV-3,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226021/index.m3u8
 CCTV-4,http://104.152.209.49:8181/720p/cctv4k.m3u8
-CCTV-4,http://8.134.101.151/cctv4
+CCTV-4,http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 CCTV-4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+CCTV-4,http://8.134.101.151/cctv4
 CCTV-4,http://45.192.97.170:8880/play/265870.m3u8
 CCTV-4,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 CCTV-4,http://8.134.101.151/cctvnews.php?id=cctv4k
-CCTV-4,http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 CCTV-4,http://39.77.161.195:4002/rtp/239.253.254.186:8000
 CCTV-4,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226428
 CCTV-4,http://z.b.bkpcp.top/m.php?id=CCTV-4国际
 CCTV-5,http://173.208.234.146/live/cctv5.m3u8
-CCTV-5,http://8.134.101.151/cctv5
 CCTV-5,http://45.192.97.170:8880/play/265871.m3u8
+CCTV-5,http://8.134.101.151/cctv5
 CCTV-5,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 CCTV-5,http://39.77.161.195:4002/rtp/239.253.254.80:8000
 CCTV-5,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226019
