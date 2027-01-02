@@ -1,15 +1,22 @@
 🕘️更新时间,#genre#
-2027-01-02 10:37:51,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+2027-01-03 00:46:17,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 
 📺央视频道,#genre#
 CCTV-1,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 CCTV-2,http://8.134.101.151/cctvnews.php?id=cctv2
 CCTV-2,http://8.134.101.151/cctv2
+CCTV-2,http://58.210.97.102:1234/631780532
 CCTV-2,http://39.77.161.195:4002/rtp/239.253.254.232:8000
 CCTV-3,http://173.208.234.146/live/cctv3.m3u8
+CCTV-3,http://60.187.244.200:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-3,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
-CCTV-4,http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 CCTV-4,http://104.152.209.49:8181/720p/cctv4k.m3u8
+CCTV-4,http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 CCTV-4,http://8.134.101.151/cctvnews.php?id=cctv4k
+CCTV-4,http://58.210.97.102:1234/608807419
+CCTV-4,http://58.210.97.102:1234/608807416
+CCTV-4,http://58.210.97.102:1234/631780421
+CCTV-4,http://121.57.88.206:898/hls/4/index.m3u8
+CCTV-4,http://120.238.84.45:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5,http://173.208.234.146/live/cctv5.m3u8
 CCTV-5,http://39.77.161.195:4002/rtp/239.253.254.80:8000
